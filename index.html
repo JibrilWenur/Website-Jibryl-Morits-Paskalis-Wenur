@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Scientific Notation Scanner - Jibryl Morits Paskalis Wenur</title>
+  <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;700&family=Montserrat:wght@500;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="action-bg"></div>
+
+  <div class="student-badge">
+    <div class="badge-ring">
+      <div class="kanji-avatar">悟</div>
+    </div>
+    <div class="student-data">
+      <div class="db-name">Jibryl Morits Paskalis Wenur</div>
+      <div class="db-row">
+        <span class="db-nim">241011060062</span>
+      </div>
+      <div class="db-course">SISTEM INFORMASI - SEM. 4 | TBA - UNSRAT</div>
+    </div>
+  </div>
+
+  <div class="title-container">
+    <div class="power-level">MATH POWER LEVEL SCANNER</div>
+    <h1 class="db-title">SCIENTIFIC<br><span>NOTATION</span></h1>
+  </div>
+
+  <div class="scouter-panel">
+    
+    <div class="input-zone">
+      <label class="zone-label">ENTER TARGET VALUE:</label>
+      <div class="input-action-group">
+        <input type="text" id="inp" placeholder="Cth: 3.5e4 atau 7.51e-9" autocomplete="off">
+        <button class="btn-scan" onclick="run()">SCAN</button>
+      </div>
+    </div>
+
+    <div class="result-zone">
+      <div class="scouter-glass" id="rright">
+        <div class="scouter-header">
+          <span class="target-log">TARGET: <span id="echo">---</span></span>
+          <span id="schip" class="status-tag">STANDBY</span>
+        </div>
+        <div class="scouter-body">
+          <div id="vword" class="verdict-text">WAITING...</div>
+          <div id="vsub" class="verdict-sub">Input a number to detect energy</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="capsule-zone">
+      <div class="capsule-box valid-box">
+        <div class="box-title">🟢 VALID ENERGY</div>
+        <div class="btn-grid">
+          <button class="ki-btn v" onclick="tryEx('3e2')">3e2</button>
+          <button class="ki-btn v" onclick="tryEx('7.51e-9')">7.51e-9</button>
+          <button class="ki-btn v" onclick="tryEx('3.5e4')">3.5e4</button>
+          <button class="ki-btn v" onclick="tryEx('-5.3e4')">-5.3e4</button>
+          <button class="ki-btn v" onclick="tryEx('9.87e2')">9.87e2</button>
+        </div>
+      </div>
+      <div class="capsule-box invalid-box">
+        <div class="box-title">🔴 INVALID ENERGY</div>
+        <div class="btn-grid">
+          <button class="ki-btn x" onclick="tryEx('300')">300</button>
+          <button class="ki-btn x" onclick="tryEx('4321.768')">4321.768</button>
+          <button class="ki-btn x" onclick="tryEx('0.2')">0.2</button>
+          <button class="ki-btn x" onclick="tryEx('10')">10</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
